@@ -1,0 +1,20 @@
+Metric,Random Forest (main),XGBoost,Rule-based (NDVI/NDBI)
+Total AOI area,239.608,239.608,239.608
+Valid (cloud-free) analysed area,239.608,239.608,239.608
+Vegetation / Agriculture area 2019,115.801,125.005,92.202
+Vegetation / Agriculture area 2025,116.628,128.67,88.672
+Built-up / Urban area 2019,79.069,72.056,132.48
+Built-up / Urban area 2025,85.855,79.037,141.279
+Other land area 2019,44.737,42.547,14.926
+Other land area 2025,37.125,31.901,9.656
+Net change in built-up area,6.785,6.981,8.799
+Net change in vegetation area,0.827,3.665,-3.529
+Agriculture-to-Urban conversion (estimated),6.106,6.123,17.86
+Agriculture-to-Urban conversion (before MMU filter),7.241,7.472,18.596
+"Agriculture-to-Urban (label flip only, no NDVI check)",9.342,10.4,23.238
+Other-to-Built-up conversion (bare/fallow -> built),13.288,13.651,5.626
+Agriculture-to-Other (fields now bare all year: possible site preparation),12.09,11.301,1.138
+Built-up-to-Vegetation (urban greening or classification error),4.273,4.031,7.694
+Percentage of AOI converted (agri -> urban),2.548,2.555,7.454
+Percentage of 2019 vegetation converted,5.273,4.898,19.37
+Built-up growth 2019->2025,8.581,9.688,6.642

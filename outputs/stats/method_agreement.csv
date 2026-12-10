@@ -1,0 +1,5 @@
+year,pair,pixel_agreement_pct
+2019,rf vs xgb,91.57
+2019,rf vs rule,67.97
+2025,rf vs xgb,90.49
+2025,rf vs rule,69.49

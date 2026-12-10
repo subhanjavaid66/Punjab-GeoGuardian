@@ -1,0 +1,161 @@
+point_id,actual_class,notes
+B001,Built-up,industrial sheds
+B002,Built-up,dense housing
+B003,Built-up,white-roof sheds
+B004,Built-up,housing with trees
+B005,Other,vacant plot in partly built scheme
+B006,Built-up,small buildings
+B007,Built-up,industrial buildings
+B008,Other,levelled plot with roads laid
+B009,Built-up,compound building
+B010,Other,graded bare land beside road
+B011,Other,bare sandy patch among fields
+B012,Built-up,houses and road
+B013,Built-up,house beside golf course
+B014,Built-up,road in sparse housing scheme
+B015,Built-up,dense housing
+B016,Built-up,road / solar panels
+B017,Other,bare land by curved road
+B018,Built-up,highway interchange
+B019,Other,scrub / bare ground
+B020,Vegetation,golf course green
+B021,Vegetation,green crop field
+B022,Built-up,building in housing area
+B023,Built-up,housing
+B024,Vegetation,park trees near campus (mixed pixel)
+B025,Built-up,sparse housing
+B026,Other,canal with tree-lined banks (mixed)
+B027,Built-up,dense housing
+B028,Vegetation,tree clump inside housing
+B029,Built-up,housing
+B030,Built-up,road in new scheme
+B031,Vegetation,crop field
+B032,Built-up,industrial units
+B033,Other,bare sandy land with rows
+B034,Vegetation,orchard / tree strip
+B035,Other,unpaved plots in planned scheme
+B036,Built-up,road junction in sparse housing
+B037,Vegetation,crop field
+B038,Built-up,road junction in sparse scheme
+B039,Vegetation,green crop field
+B040,Other,pond (water)
+B041,Built-up,white-roof building
+B042,Other,brick-red bare ground (kiln area)
+B043,Other,bare ground with drying rows
+B044,Built-up,road in housing
+B045,Other,dump / bare ground near fields
+B046,Built-up,dense housing
+B047,Built-up,houses with trees
+B048,Built-up,paved road in new scheme
+B049,Built-up,road and housing
+B050,Built-up,housing
+B051,Built-up,houses with vacant plots
+B052,Vegetation,lawn in walled garden (mixed)
+B053,Other,bare fallow field
+B054,Built-up,housing
+B055,Built-up,edge of housing next to field (mixed)
+B056,Vegetation,narrow track between fields (mostly field)
+B057,Built-up,dense housing
+B058,Other,bare plot in scheme
+B059,Built-up,housing
+B060,Built-up,road near roundabout
+A001,Built-up,edge of houses and bare land
+A002,Built-up,housing
+A003,Built-up,village houses
+A004,Vegetation,crop field
+A005,Built-up,dense housing
+A006,Other,fallow plot among fields
+A007,Built-up,road junction
+A008,Other,scrub / bare land with tracks
+A009,Built-up,road in planned scheme
+A010,Built-up,housing
+A011,Vegetation,green field
+A012,Vegetation,field next to village
+A013,Built-up,road beside park (mixed)
+A014,Built-up,roundabout road in sparse scheme
+A015,Vegetation,crop field
+A016,Vegetation,field beside tree-lined road
+A017,Built-up,dense housing
+A018,Built-up,village houses
+A019,Built-up,housing
+A020,Vegetation,green field next to dirt track
+A021,Built-up,industrial
+A022,Built-up,housing
+A023,Other,bare plots
+A024,Built-up,highway
+A025,Other,vacant plot between houses
+A026,Built-up,housing
+A027,Built-up,large building
+A028,Other,bare open land near village
+A029,Built-up,dense housing
+A030,Vegetation,crop field
+A031,Vegetation,open field inside town
+A032,Built-up,road in sparse scheme
+A033,Other,bare open ground in compound
+A034,Other,bare track between fields
+A035,Other,bare sandy land
+A036,Other,bare land near village
+A037,Built-up,house in sparse scheme
+A038,Vegetation,field corner beside bare compound
+A039,Other,canal bank (mixed with buildings)
+A040,Built-up,building in sparse scheme
+A041,Built-up,housing
+A042,Other,dump / bare ground by drain
+A043,Other,bare land by road
+A044,Built-up,housing and road
+A045,Built-up,building
+A046,Other,bare land in scheme
+A047,Other,fallow plot among green fields
+A048,Vegetation,crop field
+A049,Vegetation,crop field
+A050,Built-up,housing
+A051,Built-up,road and house
+A052,Other,bare land
+A053,Vegetation,weedy green pond (mixed)
+A054,Built-up,housing
+A055,Built-up,housing
+A056,Built-up,small building near plots
+A057,Built-up,village houses with trees
+A058,Other,bare plots in scheme
+A059,Built-up,road
+A060,Built-up,houses in sparse area
+C001,Not converted,fields in both years
+C002,Not converted,tree patch still green in 2025
+C003,Not converted,bare scheme in 2019 (not vegetation)
+C004,Converted,fields became housing and roads
+C005,Converted,field became road
+C006,Not converted,still field in 2025
+C007,Converted,trees became housing
+C008,Not converted,bare to housing (was not vegetation)
+C009,Not converted,field in both years
+C010,Not converted,housing in both years
+C011,Not converted,sports ground / road both years
+C012,Not converted,still green in 2025
+C013,Not converted,green became bare graded land (not built)
+C014,Converted,trees/field became housing
+C015,Not converted,lawn still green
+C016,Not converted,field in both years
+C017,Converted,field became scheme road
+C018,Converted,field strip became houses
+C019,Not converted,sparse houses to dense (was not vegetation)
+C020,Not converted,field in both years
+C021,Not converted,bare to housing (was not vegetation)
+C022,Not converted,road in both years
+C023,Not converted,bare in 2019 green in 2025
+C024,Not converted,trees in both years
+C025,Converted,field became highway
+C026,Converted,field became road and houses
+C027,Not converted,field in both years
+C028,Not converted,field in both years
+C029,Not converted,still field in 2025
+C030,Not converted,field in both years
+C031,Converted,green plot became houses
+C032,Converted,trees/field became dense housing
+C033,Not converted,field in both years
+C034,Converted,field became white-roof building
+C035,Not converted,field in both years
+C036,Not converted,field in both years
+C037,Converted,field edge became highway
+C038,Converted,field became scheme roads
+C039,Not converted,road in both years
+C040,Not converted,bare plots to houses (was not vegetation)

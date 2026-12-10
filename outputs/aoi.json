@@ -1,0 +1,18 @@
+{
+  "name": "Lahore Peri-Urban Belt - Raiwind Road Corridor",
+  "bbox": [
+    74.17,
+    31.32,
+    74.33,
+    31.46
+  ],
+  "year_old": 2019,
+  "year_new": 2025,
+  "season_start": "02-01",
+  "season_end": "03-31",
+  "max_cloud": 20,
+  "polygon": null,
+  "is_default": true,
+  "description": "A rectangular peri-urban belt on the south-western edge of Lahore, Punjab, covering the Raiwind Road corridor between Thokar Niaz Baig in the north and the fields north of Raiwind in the south. It mixes established neighbourhoods, large planned housing developments that were under construction during 2019-2025, brick kilns, and irrigated wheat/vegetable farmland - exactly the kind of urban-agricultural frontier where farmland loss is expected.",
+  "slug": "default"
+}

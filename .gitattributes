@@ -1,0 +1,8 @@
+* text=auto
+*.pdf binary
+*.png binary
+*.jpg binary
+*.tif binary
+*.tiff binary
+*.ipynb text eol=lf
+*.html text eol=lf

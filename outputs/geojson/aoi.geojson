@@ -1,0 +1,38 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lahore Peri-Urban Belt - Raiwind Road Corridor"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       74.17,
+       31.32
+      ],
+      [
+       74.33,
+       31.32
+      ],
+      [
+       74.33,
+       31.46
+      ],
+      [
+       74.17,
+       31.46
+      ],
+      [
+       74.17,
+       31.32
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

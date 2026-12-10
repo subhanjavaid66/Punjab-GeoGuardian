@@ -1,0 +1,89 @@
+{
+  "2019": {
+    "n": 60,
+    "correct": 36,
+    "incorrect": 24,
+    "accuracy": 0.6,
+    "area_weighted_accuracy": 0.6209919205501988,
+    "confusion": [
+      [
+        11,
+        0,
+        1
+      ],
+      [
+        4,
+        17,
+        11
+      ],
+      [
+        5,
+        3,
+        8
+      ]
+    ],
+    "precision_users": {
+      "Vegetation": 0.55,
+      "Built-up": 0.85,
+      "Other": 0.4
+    },
+    "recall_producers": {
+      "Vegetation": 0.9166666666666666,
+      "Built-up": 0.53125,
+      "Other": 0.5
+    }
+  },
+  "2025": {
+    "n": 60,
+    "correct": 40,
+    "incorrect": 20,
+    "accuracy": 0.6666666666666666,
+    "area_weighted_accuracy": 0.6689880425478458,
+    "confusion": [
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        7,
+        19,
+        9
+      ],
+      [
+        3,
+        1,
+        11
+      ]
+    ],
+    "precision_users": {
+      "Vegetation": 0.5,
+      "Built-up": 0.95,
+      "Other": 0.55
+    },
+    "recall_producers": {
+      "Vegetation": 1.0,
+      "Built-up": 0.5428571428571428,
+      "Other": 0.7333333333333333
+    }
+  },
+  "change": {
+    "n": 40,
+    "correct": 31,
+    "accuracy": 0.775,
+    "tp": 12,
+    "fp": 8,
+    "fn": 1,
+    "tn": 19,
+    "precision_conversion": 0.6,
+    "recall_conversion": 0.9230769230769231
+  },
+  "xgb_accuracy": {
+    "2019": 0.5833333333333334,
+    "2025": 0.65
+  },
+  "rule_accuracy": {
+    "2019": 0.6166666666666667,
+    "2025": 0.65
+  }
+}

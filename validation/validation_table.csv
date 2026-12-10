@@ -1,0 +1,161 @@
+Point ID,Year / Set,Lat,Lon,Actual Class,Predicted Class,Correct / Incorrect,Notes
+A001,2019,31.4184,74.20719,Built-up,Other,Incorrect,edge of houses and bare land
+A002,2019,31.42177,74.19759,Built-up,Built-up,Correct,housing
+A003,2019,31.40017,74.29833,Built-up,Other,Incorrect,village houses
+A004,2019,31.3609,74.32754,Vegetation,Vegetation,Correct,crop field
+A005,2019,31.42423,74.29363,Built-up,Built-up,Correct,dense housing
+A006,2019,31.32973,74.22486,Other,Vegetation,Incorrect,fallow plot among fields
+A007,2019,31.42932,74.22151,Built-up,Other,Incorrect,road junction
+A008,2019,31.37379,74.32639,Other,Vegetation,Incorrect,scrub / bare land with tracks
+A009,2019,31.38601,74.2671,Built-up,Other,Incorrect,road in planned scheme
+A010,2019,31.45382,74.21573,Built-up,Vegetation,Incorrect,housing
+A011,2019,31.34652,74.2715,Vegetation,Vegetation,Correct,green field
+A012,2019,31.44377,74.18056,Vegetation,Vegetation,Correct,field next to village
+A013,2019,31.36584,74.27377,Built-up,Other,Incorrect,road beside park (mixed)
+A014,2019,31.34892,74.25014,Built-up,Other,Incorrect,roundabout road in sparse scheme
+A015,2019,31.33929,74.3196,Vegetation,Vegetation,Correct,crop field
+A016,2019,31.32999,74.19353,Vegetation,Vegetation,Correct,field beside tree-lined road
+A017,2019,31.3276,74.29361,Built-up,Built-up,Correct,dense housing
+A018,2019,31.32828,74.2852,Built-up,Built-up,Correct,village houses
+A019,2019,31.42523,74.18819,Built-up,Built-up,Correct,housing
+A020,2019,31.33066,74.22884,Vegetation,Other,Incorrect,green field next to dirt track
+A021,2019,31.40574,74.23139,Built-up,Built-up,Correct,industrial
+A022,2019,31.4212,74.26735,Built-up,Built-up,Correct,housing
+A023,2019,31.39856,74.31738,Other,Built-up,Incorrect,bare plots
+A024,2019,31.36925,74.30245,Built-up,Vegetation,Incorrect,highway
+A025,2019,31.36188,74.18601,Other,Built-up,Incorrect,vacant plot between houses
+A026,2019,31.37318,74.18854,Built-up,Built-up,Correct,housing
+A027,2019,31.36889,74.18111,Built-up,Built-up,Correct,large building
+A028,2019,31.33333,74.25321,Other,Other,Correct,bare open land near village
+A029,2019,31.38911,74.3226,Built-up,Built-up,Correct,dense housing
+A030,2019,31.42121,74.31837,Vegetation,Vegetation,Correct,crop field
+A031,2019,31.41151,74.23092,Vegetation,Vegetation,Correct,open field inside town
+A032,2019,31.34999,74.17496,Built-up,Other,Incorrect,road in sparse scheme
+A033,2019,31.38494,74.25417,Other,Vegetation,Incorrect,bare open ground in compound
+A034,2019,31.35336,74.19417,Other,Other,Correct,bare track between fields
+A035,2019,31.36065,74.26645,Other,Other,Correct,bare sandy land
+A036,2019,31.41794,74.29841,Other,Other,Correct,bare land near village
+A037,2019,31.35616,74.22369,Built-up,Vegetation,Incorrect,house in sparse scheme
+A038,2019,31.32779,74.26187,Vegetation,Vegetation,Correct,field corner beside bare compound
+A039,2019,31.39988,74.174,Other,Built-up,Incorrect,canal bank (mixed with buildings)
+A040,2019,31.351,74.2065,Built-up,Other,Incorrect,building in sparse scheme
+A041,2019,31.44874,74.28808,Built-up,Built-up,Correct,housing
+A042,2019,31.42376,74.32214,Other,Vegetation,Incorrect,dump / bare ground by drain
+A043,2019,31.41616,74.209,Other,Other,Correct,bare land by road
+A044,2019,31.39792,74.25112,Built-up,Built-up,Correct,housing and road
+A045,2019,31.39284,74.17354,Built-up,Built-up,Correct,building
+A046,2019,31.42486,74.21492,Other,Other,Correct,bare land in scheme
+A047,2019,31.33162,74.20939,Other,Vegetation,Incorrect,fallow plot among green fields
+A048,2019,31.33156,74.32365,Vegetation,Vegetation,Correct,crop field
+A049,2019,31.37135,74.30717,Vegetation,Vegetation,Correct,crop field
+A050,2019,31.43695,74.29353,Built-up,Built-up,Correct,housing
+A051,2019,31.36218,74.25025,Built-up,Other,Incorrect,road and house
+A052,2019,31.39276,74.2967,Other,Other,Correct,bare land
+A053,2019,31.43079,74.32125,Vegetation,Vegetation,Correct,weedy green pond (mixed)
+A054,2019,31.39061,74.17724,Built-up,Built-up,Correct,housing
+A055,2019,31.41533,74.26571,Built-up,Built-up,Correct,housing
+A056,2019,31.41305,74.18788,Built-up,Other,Incorrect,small building near plots
+A057,2019,31.38545,74.21883,Built-up,Vegetation,Incorrect,village houses with trees
+A058,2019,31.34158,74.26029,Other,Other,Correct,bare plots in scheme
+A059,2019,31.3434,74.17397,Built-up,Other,Incorrect,road
+A060,2019,31.36291,74.22143,Built-up,Built-up,Correct,houses in sparse area
+B001,2025,31.39246,74.30775,Built-up,Vegetation,Incorrect,industrial sheds
+B002,2025,31.445,74.26506,Built-up,Built-up,Correct,dense housing
+B003,2025,31.32758,74.25777,Built-up,Other,Incorrect,white-roof sheds
+B004,2025,31.37602,74.18189,Built-up,Built-up,Correct,housing with trees
+B005,2025,31.424,74.23671,Other,Built-up,Incorrect,vacant plot in partly built scheme
+B006,2025,31.37468,74.22659,Built-up,Other,Incorrect,small buildings
+B007,2025,31.42757,74.22995,Built-up,Built-up,Correct,industrial buildings
+B008,2025,31.32046,74.27486,Other,Other,Correct,levelled plot with roads laid
+B009,2025,31.39239,74.23244,Built-up,Built-up,Correct,compound building
+B010,2025,31.37105,74.22357,Other,Other,Correct,graded bare land beside road
+B011,2025,31.37201,74.27951,Other,Other,Correct,bare sandy patch among fields
+B012,2025,31.36544,74.23634,Built-up,Built-up,Correct,houses and road
+B013,2025,31.35395,74.26114,Built-up,Other,Incorrect,house beside golf course
+B014,2025,31.40909,74.29532,Built-up,Vegetation,Incorrect,road in sparse housing scheme
+B015,2025,31.45579,74.21214,Built-up,Built-up,Correct,dense housing
+B016,2025,31.35366,74.24306,Built-up,Other,Incorrect,road / solar panels
+B017,2025,31.35156,74.25443,Other,Other,Correct,bare land by curved road
+B018,2025,31.36965,74.23126,Built-up,Built-up,Correct,highway interchange
+B019,2025,31.35718,74.30654,Other,Other,Correct,scrub / bare ground
+B020,2025,31.35253,74.26515,Vegetation,Vegetation,Correct,golf course green
+B021,2025,31.37387,74.29032,Vegetation,Vegetation,Correct,green crop field
+B022,2025,31.39818,74.26605,Built-up,Built-up,Correct,building in housing area
+B023,2025,31.37795,74.26179,Built-up,Built-up,Correct,housing
+B024,2025,31.33715,74.19852,Vegetation,Vegetation,Correct,park trees near campus (mixed pixel)
+B025,2025,31.43616,74.24829,Built-up,Vegetation,Incorrect,sparse housing
+B026,2025,31.45391,74.30919,Other,Vegetation,Incorrect,canal with tree-lined banks (mixed)
+B027,2025,31.42873,74.27434,Built-up,Other,Incorrect,dense housing
+B028,2025,31.33227,74.24092,Vegetation,Vegetation,Correct,tree clump inside housing
+B029,2025,31.42474,74.24049,Built-up,Built-up,Correct,housing
+B030,2025,31.32031,74.17575,Built-up,Other,Incorrect,road in new scheme
+B031,2025,31.33791,74.33064,Vegetation,Vegetation,Correct,crop field
+B032,2025,31.43512,74.3209,Built-up,Built-up,Correct,industrial units
+B033,2025,31.36406,74.29492,Other,Other,Correct,bare sandy land with rows
+B034,2025,31.3403,74.211,Vegetation,Vegetation,Correct,orchard / tree strip
+B035,2025,31.44519,74.17729,Other,Other,Correct,unpaved plots in planned scheme
+B036,2025,31.32123,74.20696,Built-up,Other,Incorrect,road junction in sparse housing
+B037,2025,31.36645,74.30237,Vegetation,Vegetation,Correct,crop field
+B038,2025,31.32733,74.24632,Built-up,Built-up,Correct,road junction in sparse scheme
+B039,2025,31.3621,74.29988,Vegetation,Vegetation,Correct,green crop field
+B040,2025,31.40425,74.31829,Other,Other,Correct,pond (water)
+B041,2025,31.41564,74.22794,Built-up,Other,Incorrect,white-roof building
+B042,2025,31.33957,74.28785,Other,Other,Correct,brick-red bare ground (kiln area)
+B043,2025,31.34223,74.27868,Other,Other,Correct,bare ground with drying rows
+B044,2025,31.38557,74.26826,Built-up,Built-up,Correct,road in housing
+B045,2025,31.42351,74.32635,Other,Vegetation,Incorrect,dump / bare ground near fields
+B046,2025,31.40984,74.19422,Built-up,Built-up,Correct,dense housing
+B047,2025,31.35109,74.22132,Built-up,Built-up,Correct,houses with trees
+B048,2025,31.38533,74.28992,Built-up,Vegetation,Incorrect,paved road in new scheme
+B049,2025,31.33666,74.23584,Built-up,Built-up,Correct,road and housing
+B050,2025,31.40755,74.27945,Built-up,Built-up,Correct,housing
+B051,2025,31.40475,74.17291,Built-up,Vegetation,Incorrect,houses with vacant plots
+B052,2025,31.44766,74.2261,Vegetation,Vegetation,Correct,lawn in walled garden (mixed)
+B053,2025,31.45344,74.16953,Other,Vegetation,Incorrect,bare fallow field
+B054,2025,31.35677,74.24945,Built-up,Vegetation,Incorrect,housing
+B055,2025,31.34952,74.23006,Built-up,Vegetation,Incorrect,edge of housing next to field (mixed)
+B056,2025,31.32729,74.18031,Vegetation,Vegetation,Correct,narrow track between fields (mostly field)
+B057,2025,31.45885,74.27263,Built-up,Built-up,Correct,dense housing
+B058,2025,31.40807,74.21454,Other,Other,Correct,bare plot in scheme
+B059,2025,31.40534,74.25569,Built-up,Built-up,Correct,housing
+B060,2025,31.33228,74.27445,Built-up,Other,Incorrect,road near roundabout
+C001,Change 2019->2025,31.32136,74.30627,Not converted,Not converted,Correct,fields in both years
+C002,Change 2019->2025,31.38949,74.20039,Not converted,Not converted,Correct,tree patch still green in 2025
+C003,Change 2019->2025,31.40494,74.17491,Not converted,Not converted,Correct,bare scheme in 2019 (not vegetation)
+C004,Change 2019->2025,31.44512,74.18055,Converted,Converted,Correct,fields became housing and roads
+C005,Change 2019->2025,31.35601,74.32463,Converted,Converted,Correct,field became road
+C006,Change 2019->2025,31.38672,74.23333,Not converted,Not converted,Correct,still field in 2025
+C007,Change 2019->2025,31.45273,74.24353,Converted,Not converted,Incorrect,trees became housing
+C008,Change 2019->2025,31.4063,74.29776,Not converted,Not converted,Correct,bare to housing (was not vegetation)
+C009,Change 2019->2025,31.32039,74.29482,Not converted,Not converted,Correct,field in both years
+C010,Change 2019->2025,31.41424,74.2654,Not converted,Converted,Incorrect,housing in both years
+C011,Change 2019->2025,31.42977,74.17858,Not converted,Converted,Incorrect,sports ground / road both years
+C012,Change 2019->2025,31.38712,74.24048,Not converted,Converted,Incorrect,still green in 2025
+C013,Change 2019->2025,31.35246,74.23886,Not converted,Not converted,Correct,green became bare graded land (not built)
+C014,Change 2019->2025,31.45381,74.18405,Converted,Converted,Correct,trees/field became housing
+C015,Change 2019->2025,31.44046,74.19985,Not converted,Converted,Incorrect,lawn still green
+C016,Change 2019->2025,31.33023,74.17356,Not converted,Not converted,Correct,field in both years
+C017,Change 2019->2025,31.33404,74.19224,Converted,Converted,Correct,field became scheme road
+C018,Change 2019->2025,31.40244,74.30136,Converted,Converted,Correct,field strip became houses
+C019,Change 2019->2025,31.32963,74.23747,Not converted,Converted,Incorrect,sparse houses to dense (was not vegetation)
+C020,Change 2019->2025,31.32468,74.32012,Not converted,Not converted,Correct,field in both years
+C021,Change 2019->2025,31.41207,74.28088,Not converted,Converted,Incorrect,bare to housing (was not vegetation)
+C022,Change 2019->2025,31.36797,74.23748,Not converted,Converted,Incorrect,road in both years
+C023,Change 2019->2025,31.39464,74.24568,Not converted,Not converted,Correct,bare in 2019 green in 2025
+C024,Change 2019->2025,31.40641,74.23717,Not converted,Not converted,Correct,trees in both years
+C025,Change 2019->2025,31.36431,74.17116,Converted,Converted,Correct,field became highway
+C026,Change 2019->2025,31.41738,74.17332,Converted,Converted,Correct,field became road and houses
+C027,Change 2019->2025,31.32533,74.25916,Not converted,Not converted,Correct,field in both years
+C028,Change 2019->2025,31.35818,74.27551,Not converted,Not converted,Correct,field in both years
+C029,Change 2019->2025,31.35958,74.26846,Not converted,Not converted,Correct,still field in 2025
+C030,Change 2019->2025,31.35721,74.33009,Not converted,Not converted,Correct,field in both years
+C031,Change 2019->2025,31.36618,74.19554,Converted,Converted,Correct,green plot became houses
+C032,Change 2019->2025,31.44769,74.23104,Converted,Converted,Correct,trees/field became dense housing
+C033,Change 2019->2025,31.34943,74.29229,Not converted,Not converted,Correct,field in both years
+C034,Change 2019->2025,31.36577,74.2009,Converted,Converted,Correct,field became white-roof building
+C035,Change 2019->2025,31.45733,74.17066,Not converted,Not converted,Correct,field in both years
+C036,Change 2019->2025,31.37634,74.29704,Not converted,Not converted,Correct,field in both years
+C037,Change 2019->2025,31.36527,74.17883,Converted,Converted,Correct,field edge became highway
+C038,Change 2019->2025,31.39677,74.18108,Converted,Converted,Correct,field became scheme roads
+C039,Change 2019->2025,31.38816,74.28012,Not converted,Converted,Incorrect,road in both years
+C040,Change 2019->2025,31.37528,74.23689,Not converted,Not converted,Correct,bare plots to houses (was not vegetation)

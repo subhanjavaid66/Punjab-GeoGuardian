@@ -1,0 +1,54 @@
+{
+  "RandomForest": {
+    "holdout_accuracy": 0.8066037735849056,
+    "confusion": [
+      [
+        145,
+        0,
+        0
+      ],
+      [
+        0,
+        121,
+        19
+      ],
+      [
+        0,
+        63,
+        76
+      ]
+    ],
+    "text": "              precision    recall  f1-score   support\n\n  Vegetation       1.00      1.00      1.00       145\n    Built-up       0.66      0.86      0.75       140\n       Other       0.80      0.55      0.65       139\n\n    accuracy                           0.81       424\n   macro avg       0.82      0.80      0.80       424\nweighted avg       0.82      0.81      0.80       424\n",
+    "n_train": 1976,
+    "n_test": 424,
+    "oob_accuracy": 0.8275
+  },
+  "XGBoost": {
+    "holdout_accuracy": 0.8183962264150944,
+    "confusion": [
+      [
+        145,
+        0,
+        0
+      ],
+      [
+        0,
+        117,
+        23
+      ],
+      [
+        0,
+        54,
+        85
+      ]
+    ],
+    "text": "              precision    recall  f1-score   support\n\n  Vegetation       1.00      1.00      1.00       145\n    Built-up       0.68      0.84      0.75       140\n       Other       0.79      0.61      0.69       139\n\n    accuracy                           0.82       424\n   macro avg       0.82      0.82      0.81       424\nweighted avg       0.83      0.82      0.82       424\n",
+    "n_train": 1976,
+    "n_test": 424
+  },
+  "samples_per_class": {
+    "Vegetation": 800,
+    "Built-up": 800,
+    "Other": 800
+  }
+}

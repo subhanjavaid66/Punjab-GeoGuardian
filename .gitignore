@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+# Large intermediate rasters (re-created by run_pipeline.py); small class/change rasters are kept
+data/s2_composite_*.tif
+data/ndvi_annual_*.tif
+data/ndvi_*.tif
+data/ndbi_*.tif
+data/rf_confidence_*.tif
+data/custom/
+# Local environment and per-user runs
+.venv/
+venv/
+outputs/custom/
+.env
+*.log

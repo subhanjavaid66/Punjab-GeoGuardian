@@ -1,0 +1,21 @@
+Point,Location,Expected,Model result,Error type,Possible reason
+A007,"31.4293, 74.2215",Built-up (road junction),Other,Missed built-up,"A road is only 1-2 pixels wide. At 10 m the pixel mixes asphalt with the bare verge around it, so it looks like bare soil."
+A009,"31.3860, 74.2671",Built-up (scheme road),Other,Missed built-up,"New scheme roads sit among empty levelled plots. Asphalt and dry soil have very similar NDBI, so the road is absorbed into the bare class."
+A059,"31.3434, 74.1740",Built-up (road),Other,Missed built-up,Same road problem: thin linear feature plus the 3x3 majority filter removes it.
+B030,"31.3203, 74.1758",Built-up (road in new scheme),Other,Missed built-up,Brand-new road surrounded by sandy plots. The majority filter merges it into the surrounding Other area.
+A010,"31.4538, 74.2157",Built-up (housing),Vegetation,Missed built-up,"Housing with many trees and lawns. The 30 m neighbourhood is green enough that NDVI wins."
+A057,"31.3855, 74.2188",Built-up (village with trees),Vegetation,Missed built-up,"Village houses under tree canopy. From above, much of the pixel is leaves."
+B054,"31.3568, 74.2495",Built-up (housing),Vegetation,Missed built-up,"Planted streets and parks raise NDVI. The annual NDVI p90 feature makes green housing look like farmland."
+B001,"31.3925, 74.3078",Built-up (industrial sheds),Vegetation,Missed built-up,"Sheds sit next to a large green field. The 7x7 context features carry the field's greenness into the shed pixel."
+B003,"31.3276, 74.2578",Built-up (white-roof sheds),Other,Missed built-up,"Bright white roofs reflect strongly in all bands, like bright sand. White roofs are rare in the training data."
+A023,"31.3986, 74.3174",Other (bare plots),Built-up,False built-up,"Compacted bare plots in a scheme have high NDBI, so dry soil looks like concrete in SWIR."
+A025,"31.3619, 74.1860",Other (vacant plot),Built-up,False built-up,"A small empty plot between houses. The pixel and its context are dominated by the surrounding roofs."
+A006,"31.3297, 74.2249",Other (fallow plot),Vegetation,False vegetation,"The plot was fallow on the Wayback date but green during the Feb-Mar composite. This is a date mismatch, not a true model error."
+A047,"31.3316, 74.2094",Other (fallow plot),Vegetation,False vegetation,"Same seasonal issue: the annual NDVI p90 remembers when the field was green earlier in the year."
+B045,"31.4235, 74.3264",Other (dump / bare ground),Vegetation,False vegetation,"A waste dump with weeds next to fields. The patchy weed cover and the green surroundings push NDVI up."
+B026,"31.4539, 74.3092",Other (canal),Vegetation,Mixed pixel,"A narrow canal lined with trees. The water is narrower than one pixel, so the trees dominate."
+C010,"31.4142, 74.2654",Not converted (housing both years),Converted,False change,"In 2019 the area's trees and lawns made the pixel look like vegetation. Small greenery loss in an existing colony reads as conversion."
+C012,"31.3871, 74.2405",Not converted (still green),Converted,False change,"The 2025 composite caught the field after harvest and next to new buildings. The NDVI drop is seasonal, not permanent."
+C019,"31.3296, 74.2375",Not converted (sparse to dense housing),Converted,False change,"A green gap inside a partly built area in 2019 was filled. It is real urban growth, but the land was not farmland."
+C022,"31.3680, 74.2375",Not converted (road both years),Converted,False change,"Verge planting beside the road was cleared during widening. A thin green strip makes the 2019 pixel look like vegetation."
+C007,"31.4527, 74.2435",Converted (trees to housing),Not converted,Missed change,"The new houses still keep tree cover, so the NDVI drop stayed below the 0.10 confirmation threshold."

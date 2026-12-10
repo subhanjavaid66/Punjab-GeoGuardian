@@ -1,0 +1,67 @@
+{
+  "aoi": {
+    "name": "Lahore Peri-Urban Belt - Raiwind Road Corridor",
+    "bbox": [
+      74.17,
+      31.32,
+      74.33,
+      31.46
+    ],
+    "year_old": 2019,
+    "year_new": 2025,
+    "season_start": "02-01",
+    "season_end": "03-31",
+    "max_cloud": 20,
+    "polygon": null,
+    "is_default": true,
+    "description": "A rectangular peri-urban belt on the south-western edge of Lahore, Punjab, covering the Raiwind Road corridor between Thokar Niaz Baig in the north and the fields north of Raiwind in the south. It mixes established neighbourhoods, large planned housing developments that were under construction during 2019-2025, brick kilns, and irrigated wheat/vegetable farmland - exactly the kind of urban-agricultural frontier where farmland loss is expected.",
+    "slug": "default"
+  },
+  "mode": "thorough",
+  "crs": "EPSG:32643",
+  "pixels": 2396079,
+  "runtime_s": 99.2,
+  "scenes": {
+    "2019": 11,
+    "2025": 14
+  },
+  "annual_scenes": {
+    "2019": 78,
+    "2025": 103
+  },
+  "holdout_accuracy": 0.8066037735849056,
+  "oob_accuracy": 0.8275,
+  "samples_per_class": {
+    "Vegetation": 800,
+    "Built-up": 800,
+    "Other": 800
+  },
+  "worldcover_agreement": {
+    "2019": 0.7249,
+    "2025": 0.7097
+  },
+  "conversion_patches": 287,
+  "stats": {
+    "Total AOI area": 239.608,
+    "Valid (cloud-free) analysed area": 239.608,
+    "Vegetation / Agriculture area 2019": 115.801,
+    "Vegetation / Agriculture area 2025": 116.628,
+    "Built-up / Urban area 2019": 79.069,
+    "Built-up / Urban area 2025": 85.855,
+    "Other land area 2019": 44.737,
+    "Other land area 2025": 37.125,
+    "Net change in built-up area": 6.785,
+    "Net change in vegetation area": 0.827,
+    "Agriculture-to-Urban conversion (estimated)": 6.106,
+    "Agriculture-to-Urban conversion (before MMU filter)": 7.241,
+    "Agriculture-to-Urban (label flip only, no NDVI check)": 9.342,
+    "Other-to-Built-up conversion (bare/fallow -> built)": 13.288,
+    "Agriculture-to-Other (fields now bare all year: possible site preparation)": 12.09,
+    "Built-up-to-Vegetation (urban greening or classification error)": 4.273,
+    "Percentage of AOI converted (agri -> urban)": 2.548,
+    "Percentage of 2019 vegetation converted": 5.273,
+    "Built-up growth 2019->2025": 8.581
+  },
+  "summary_text": "In this 239.6 km\u00b2 area, built-up land grew from about 79.1 km\u00b2 in 2019 to 85.9 km\u00b2 in 2025 (+6.8 km\u00b2, +8.6%). About **6.11 km\u00b2 (2.5% of the area)** of land that was green or farmed in 2019 appears to have become built-up by 2025, which is 5.3% of the 2019 vegetation/agriculture. Another 13.29 km\u00b2 of land that was already bare in 2019 was built on, and 12.09 km\u00b2 of farmland became bare all year (possible site preparation). For scale, 1 km\u00b2 = 100 hectares, about 247 acres or 140 football pitches. These are satellite-based estimates of *possible* change, not official records.",
+  "finished": "2026-12-09 12:05"
+}

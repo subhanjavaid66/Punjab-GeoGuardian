@@ -1,0 +1,142 @@
+[
+  {
+    "scene_id": "S2C_MSIL2A_20250203T055101_R048_T43RDQ_20250203T095011",
+    "date": "2025-02-03",
+    "mgrs_tile": "43RDQ",
+    "cloud_cover_pct": 0.01,
+    "processing_baseline": "05.11",
+    "platform": "Sentinel-2C",
+    "valid_fraction_in_aoi": 0.464,
+    "used_in_composite": true
+  },
+  {
+    "scene_id": "S2B_MSIL2A_20250205T053929_R005_T43RDQ_20250205T074703",
+    "date": "2025-02-05",
+    "mgrs_tile": "43RDQ",
+    "cloud_cover_pct": 0.01,
+    "processing_baseline": "05.11",
+    "platform": "Sentinel-2B",
+    "valid_fraction_in_aoi": 1.0,
+    "used_in_composite": true
+  },
+  {
+    "scene_id": "S2B_MSIL2A_20250208T054919_R048_T43RDQ_20250208T075019",
+    "date": "2025-02-08",
+    "mgrs_tile": "43RDQ",
+    "cloud_cover_pct": 9.17,
+    "processing_baseline": "05.11",
+    "platform": "Sentinel-2B",
+    "valid_fraction_in_aoi": 0.537,
+    "used_in_composite": true
+  },
+  {
+    "scene_id": "S2B_MSIL2A_20250218T054819_R048_T43RDQ_20250218T074904",
+    "date": "2025-02-18",
+    "mgrs_tile": "43RDQ",
+    "cloud_cover_pct": 0.0,
+    "processing_baseline": "05.11",
+    "platform": "Sentinel-2B",
+    "valid_fraction_in_aoi": 0.454,
+    "used_in_composite": true
+  },
+  {
+    "scene_id": "S2C_MSIL2A_20250223T054851_R048_T43RDQ_20250223T093855",
+    "date": "2025-02-23",
+    "mgrs_tile": "43RDQ",
+    "cloud_cover_pct": 0.0,
+    "processing_baseline": "05.11",
+    "platform": "Sentinel-2C",
+    "valid_fraction_in_aoi": 0.541,
+    "used_in_composite": true
+  },
+  {
+    "scene_id": "S2C_MSIL2A_20250302T053801_R005_T43RDQ_20250302T110312",
+    "date": "2025-03-02",
+    "mgrs_tile": "43RDQ",
+    "cloud_cover_pct": 0.01,
+    "processing_baseline": "05.11",
+    "platform": "Sentinel-2C",
+    "valid_fraction_in_aoi": 1.0,
+    "used_in_composite": true
+  },
+  {
+    "scene_id": "S2C_MSIL2A_20250305T054741_R048_T43RDQ_20250305T090156",
+    "date": "2025-03-05",
+    "mgrs_tile": "43RDQ",
+    "cloud_cover_pct": 0.05,
+    "processing_baseline": "05.11",
+    "platform": "Sentinel-2C",
+    "valid_fraction_in_aoi": 0.483,
+    "used_in_composite": true
+  },
+  {
+    "scene_id": "S2B_MSIL2A_20250307T053649_R005_T43RDQ_20250307T082113",
+    "date": "2025-03-07",
+    "mgrs_tile": "43RDQ",
+    "cloud_cover_pct": 1.95,
+    "processing_baseline": "05.11",
+    "platform": "Sentinel-2B",
+    "valid_fraction_in_aoi": 1.0,
+    "used_in_composite": true
+  },
+  {
+    "scene_id": "S2B_MSIL2A_20250317T053649_R005_T43RDQ_20250317T075158",
+    "date": "2025-03-17",
+    "mgrs_tile": "43RDQ",
+    "cloud_cover_pct": 0.0,
+    "processing_baseline": "05.11",
+    "platform": "Sentinel-2B",
+    "valid_fraction_in_aoi": 1.0,
+    "used_in_composite": true
+  },
+  {
+    "scene_id": "S2B_MSIL2A_20250320T054639_R048_T43RDQ_20250320T080133",
+    "date": "2025-03-20",
+    "mgrs_tile": "43RDQ",
+    "cloud_cover_pct": 0.0,
+    "processing_baseline": "05.11",
+    "platform": "Sentinel-2B",
+    "valid_fraction_in_aoi": 0.471,
+    "used_in_composite": true
+  },
+  {
+    "scene_id": "S2C_MSIL2A_20250322T053701_R005_T43RDQ_20250322T104614",
+    "date": "2025-03-22",
+    "mgrs_tile": "43RDQ",
+    "cloud_cover_pct": 0.01,
+    "processing_baseline": "05.11",
+    "platform": "Sentinel-2C",
+    "valid_fraction_in_aoi": 1.0,
+    "used_in_composite": true
+  },
+  {
+    "scene_id": "S2B_MSIL2A_20250327T053649_R005_T43RDQ_20250327T075936",
+    "date": "2025-03-27",
+    "mgrs_tile": "43RDQ",
+    "cloud_cover_pct": 0.0,
+    "processing_baseline": "05.11",
+    "platform": "Sentinel-2B",
+    "valid_fraction_in_aoi": 1.0,
+    "used_in_composite": true
+  },
+  {
+    "scene_id": "S2A_MSIL2A_20250327T055251_R048_T43RDQ_20250327T084114",
+    "date": "2025-03-27",
+    "mgrs_tile": "43RDQ",
+    "cloud_cover_pct": 0.0,
+    "processing_baseline": "05.11",
+    "platform": "Sentinel-2A",
+    "valid_fraction_in_aoi": 0.653,
+    "used_in_composite": true
+  },
+  {
+    "scene_id": "S2B_MSIL2A_20250330T054639_R048_T43RDQ_20250330T075325",
+    "date": "2025-03-30",
+    "mgrs_tile": "43RDQ",
+    "cloud_cover_pct": 0.02,
+    "processing_baseline": "05.11",
+    "platform": "Sentinel-2B",
+    "valid_fraction_in_aoi": 0.527,
+    "used_in_composite": true
+  }
+]
