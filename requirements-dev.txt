@@ -1,0 +1,9 @@
+# Extra tools for local work (notebooks, PDF checks, screenshots).
+-r requirements.txt
+nbformat>=5.9
+nbconvert>=7.0
+ipykernel>=6.0
+pymupdf>=1.24
+# playwright>=1.40          # tools/screenshots.py
+# earthengine-api>=0.1.390  # GEE notebook (Colab)
+# geemap>=0.30
